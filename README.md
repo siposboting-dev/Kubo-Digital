@@ -1,2 +1,2 @@
 # Kubo-Digital
-https://yourdomain.com
+https://siposboting-dev.github.io/Kubo-Digital/
